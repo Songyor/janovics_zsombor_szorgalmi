@@ -1,0 +1,101 @@
+img {
+  width: 50%;
+  height: auto;
+  border-radius: 8px;
+}
+
+main {
+  display: grid;
+  grid-template-areas:
+    "h h h"
+    "n n n"
+    "as ar ar"
+    "f f f";
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  background-color: #fff8f0;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+header {
+  grid-area: h;
+  background-color: #b30000;
+  color: white;
+  font-size: 28px;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+nav {
+  grid-area: n;
+  background-color: #ffcccc;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #b30000;
+  font-weight: bold;
+  margin: 0 15px;
+}
+
+nav a:hover {
+  color: #660000;
+}
+
+article {
+  grid-area: ar;
+  text-align: justify;
+  background-color: #fff0f0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+article h2 {
+  color: #b30000;
+  background-color: #ffe6e6;
+  padding: 8px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+aside {
+  grid-area: as;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer {
+  grid-area: f;
+  text-align: center;
+  color: #b30000;
+  font-weight: bold;
+  background-color: #ffe6e6;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+
+body {
+  background-color: #f5e1da;
+  margin: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+@media screen and (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "n"
+      "ar"
+      "as"
+      "f";
+  }
+}
